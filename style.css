@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HAR BIR BLOK */
+header, section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* VIDEO BACKGROUND */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* NAVBAR */
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  gap: 50px;
+}
+
+.navbar img {
+  width: 120px;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  opacity: 0.7;
+}
+
+/* CONTENT */
+.content {
+  position: absolute;
+  bottom: 100px;
+  left: 100px;
+  color: white;
+}
+
+.content p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.content h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 30px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
+
+
+.footer1{
+    background-color: black;
+    display: flex;
+    height: 45px;
+    gap: 30px;
+    margin-top: auto;
+    justify-content: center;
+ 
+}
+
+.a1{
+  color: white;
+  margin: 10px;
+}
